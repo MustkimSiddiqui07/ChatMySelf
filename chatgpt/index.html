@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ChatGPT Web Demo</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="app">
+    <header>
+      <h1>ChatGPT Demo</h1>
+      <p>Secure proxy + simple frontend (HTML, CSS, vanilla JS)</p>
+    </header>
+
+    <main>
+      <div id="chat" class="chat-window"></div>
+
+      <form id="chat-form" class="chat-form" autocomplete="off">
+        <input id="message" type="text" placeholder="Type a message..." aria-label="Message" required />
+        <button type="submit">Send</button>
+      </form>
+
+    </main>
+
+    <footer>
+      <small>Don't put API keys in frontend — this demo uses a backend proxy.</small>
+    </footer>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
